@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ecosistema Solar · Multiagente</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="cielo"></canvas>
+
+  <header class="barra">
+    <div class="titulo">☀️ Ecosistema Solar <span>multiagente</span></div>
+    <div class="controles">
+      <button id="pausa" title="Pausar / continuar (espacio)">⏸</button>
+      <label>Velocidad <input id="velocidad" type="range" min="0.25" max="5" step="0.25" value="1" /></label>
+      <span id="velTxt">1x</span>
+      <button id="llamarada">🔥 Llamarada solar</button>
+      <button id="asteroide">☄️ Lanzar asteroide</button>
+      <button id="cometa">🧊 Nuevo cometa</button>
+      <button id="centrar">🎯 Centrar</button>
+    </div>
+    <div class="reloj">Año <b id="anio">0.0</b> · Agentes <b id="nAgentes">0</b> · Mensajes <b id="nMensajes">0</b></div>
+  </header>
+
+  <aside class="panel izq">
+    <h2>Agentes</h2>
+    <ul id="lista"></ul>
+  </aside>
+
+  <aside class="panel der">
+    <section id="inspector">
+      <h2>Inspector</h2>
+      <p class="vacio">Haz clic en un planeta, luna o cometa para ver qué piensa.</p>
+    </section>
+    <section>
+      <h2>Bus de mensajes</h2>
+      <ol id="log"></ol>
+    </section>
+  </aside>
+
+  <footer class="ayuda">Rueda: zoom · Arrastrar: mover · Clic: seleccionar y seguir · Doble clic: dejar de seguir</footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "ecosistema-solar",
+  "version": "1.0.0",
+  "description": "Sistema solar multiagente: cada cuerpo celeste es un agente autónomo",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs 3000",
+    "start": "node server.mjs"
+  }
+}
